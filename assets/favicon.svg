@@ -1,0 +1,7 @@
+<svg width="64" height="64" viewBox="0 0 132 132" xmlns="http://www.w3.org/2000/svg">
+  <rect width="132" height="132" fill="#F7F5F0"/>
+  <rect x="14" y="10" width="104" height="104" fill="none" stroke="#16324F" stroke-width="4"/>
+  <path d="M40 42h52M40 62h52M40 82h52" stroke="#16324F" stroke-width="4" stroke-linecap="square"/>
+  <path d="M48 34v56M66 34v56M84 34v56" stroke="#16324F" stroke-width="3" stroke-linecap="square"/>
+  <text x="66" y="130" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" font-weight="700" letter-spacing="2" fill="#16324F">IBDF</text>
+</svg>
